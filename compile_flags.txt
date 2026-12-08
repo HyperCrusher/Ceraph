@@ -1,5 +1,0 @@
--std=c17
--Wall
--Wextra
--Iinclude
--Ivendor/raylib-6.2_win64_mingw-w64/include
